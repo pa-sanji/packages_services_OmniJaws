@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="generic_show_more">Több megjelenítése</string>
+    <string name="generic_show_less">Kevesebb megjelenítése</string>
+    <string name="generic_back">Vissza</string>
+    <string name="generic_appearance">Megjelenés</string>
+    <string name="generic_settings">Beállítások</string>
+    <string name="generic_unknown">Ismeretlen</string>
+    <string name="generic_off">Ki</string>
+    <string name="generic_on">Be</string>
+    <string name="generic_more_options">További beállítások</string>
+    <string name="generic_advanced">Haladó</string>
+    <string name="generic_retry">Próbálja újra</string>
+    <string name="generic_search">Keresés</string>
+    <string name="generic_delete">Törlés</string>
+    <string name="generic_open">Megnyitás</string>
+    <string name="generic_save">Mentés</string>
+    <string name="generic_clear">Törlés</string>
+    <string name="generic_share">Megosztás</string>
+    <string name="generic_copy">Másolás</string>
+    <string name="generic_sort">Rendezés</string>
+    <string name="generic_import">Importálás</string>
+    <string name="generic_export">Exportálás</string>
+    <string name="generic_select_all">Az összes kijelölése</string>
+    <string name="generic_pause">Szünet</string>
+    <string name="generic_resume">Folytatás</string>
+    <string name="generic_stop">Megállítás</string>
+    <string name="generic_rename">Átnevezés</string>
+    <string name="generic_refresh">Frissítés</string>
+</resources>

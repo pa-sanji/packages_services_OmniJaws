@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="updater_link_telegram">电报</string>
+    <string name="updater_link_donate">捐赠</string>
+    <string name="updater_link_forum">论坛</string>
+    <string name="updater_build_unofficial">非官方版本</string>
+    <string name="updater_maintainer_by">由 <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g>维护</string>
+    <string name="updater_menu_download_connections">并行连接</string>
+    <string name="updater_menu_download_connections_summary">%1$s · 应用于新下载</string>
+    <string name="updater_download_connections_dialog_message">多连接并行下载可提速低速镜像。正在进行 / 暂停的下载维持原有连接数，新设置对后续下载生效。</string>
+    <plurals name="updater_download_connections_count">
+        <item quantity="other">%d 条连接</item>
+    </plurals>
+    <string name="updater_menu_download_mirror">下载镜像源</string>
+    <string name="updater_download_mirror_auto">自动选择可用镜像源</string>
+    <string name="updater_download_mirror_fastest">测试并使用最快镜像源</string>
+    <string name="updater_download_mirror_choose">显示可用镜像源</string>
+    <string name="updater_download_mirror_dialog_message">自动选择由 SourceForge 分配镜像源；测速模式会在每次下载前测试多个镜像并选用速度最快的，会产生少量额外流量；选择显示可用镜像时，点击下载会列出全部镜像。</string>
+    <string name="updater_download_mirror_list_title">可用镜像源</string>
+    <string name="updater_download_mirror_loading">正在加载镜像源…</string>
+    <string name="updater_download_mirror_list_failed">无法加载镜像源。将使用自动选择模式下载。</string>
+    <string name="updater_download_speed">%1$s/秒</string>
+    <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
+    <string name="updater_changelog_title">本次更新内容</string>
+    <string name="updater_changelog_loading">正在加载最近更新…</string>
+    <string name="updater_changelog_failed">近期更新暂无法查看。</string>
+    <string name="updater_changelog_empty">此版本未提供更新日志。</string>
+    <string name="updater_changelog_show_complete">查看完整更新日志</string>
+</resources>

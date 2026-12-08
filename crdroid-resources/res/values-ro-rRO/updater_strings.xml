@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="updater_link_telegram">Telegram</string>
+    <string name="updater_link_donate">Donează</string>
+    <string name="updater_link_forum">Forum</string>
+    <string name="updater_build_unofficial">Neoficial</string>
+    <string name="updater_maintainer_by">de <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <string name="updater_menu_download_connections">Conexiuni paralele</string>
+    <string name="updater_menu_download_connections_summary">%1$s · Se aplică la descărcări noi</string>
+    <string name="updater_download_connections_dialog_message">Descărcarea pe mai multe conexiuni simultan poate accelera oglinzile minore. O descărcare care a început deja sau este întreruptă păstrează numărul de conexiuni cu care a început. Noua valoare se aplică de la următoarea descărcare.</string>
+    <plurals name="updater_download_connections_count">
+        <item quantity="one">%d conexiune</item>
+        <item quantity="few">%d conexiuni</item>
+        <item quantity="other">%d conexiuni</item>
+    </plurals>
+    <string name="updater_menu_download_mirror">Alternative de descărcare</string>
+    <string name="updater_download_mirror_auto">Auto-selectare server disponibil</string>
+    <string name="updater_download_mirror_fastest">Încercați și folosiți cel mai rapid server</string>
+    <string name="updater_download_mirror_choose">Arată server disponibil</string>
+    <string name="updater_download_mirror_dialog_message">Auto-selectează lasă SourceForge să alegă un server. Testarea încearcă mai multe servere înainte de fiecare descărcare și folosește cel mai rapid, folosind câțiva MB de date suplimentare. Arată serverele disponibile când apeși pe descărcare.</string>
+    <string name="updater_download_mirror_list_title">Servere disponibile</string>
+    <string name="updater_download_mirror_loading">Se încarcă serverele…</string>
+    <string name="updater_download_mirror_list_failed">Nu s-au putut încărca serverele. Se descarcă cu selectare automată.</string>
+    <string name="updater_download_speed">%1$s/s</string>
+    <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
+    <string name="updater_changelog_title">What\'s new in this update</string>
+    <string name="updater_changelog_loading">Loading recent changes…</string>
+    <string name="updater_changelog_failed">Recent changes are temporarily unavailable.</string>
+    <string name="updater_changelog_empty">No changelog was provided for this build.</string>
+    <string name="updater_changelog_show_complete">Show complete changelog</string>
+</resources>

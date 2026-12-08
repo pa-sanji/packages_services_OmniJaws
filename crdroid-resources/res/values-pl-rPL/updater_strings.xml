@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="updater_link_telegram">Telegram</string>
+    <string name="updater_link_donate">Wesprzyj</string>
+    <string name="updater_link_forum">Forum</string>
+    <string name="updater_build_unofficial">Nieoficjalny</string>
+    <string name="updater_maintainer_by">dzięki <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <string name="updater_menu_download_connections">Równoległe połączenia</string>
+    <string name="updater_menu_download_connections_summary">%1$s · Dotyczy nowych pobrań</string>
+    <string name="updater_download_connections_dialog_message">Pobieranie plików jednocześnie poprzez kilka połączeń może przyspieszyć działanie wolnych serwerów lustrzanych. Pobieranie, które już się rozpoczęło lub zostało wstrzymane, zachowuje liczbę połączeń z początku procesu. Nowa wartość zacznie obowiązywać od następnego pobrania.</string>
+    <plurals name="updater_download_connections_count">
+        <item quantity="one">%d połączenie</item>
+        <item quantity="few">%d połączenia</item>
+        <item quantity="many">%d połączeń</item>
+        <item quantity="other">%d połączeń</item>
+    </plurals>
+    <string name="updater_menu_download_mirror">Serwer lustrzany pobierania</string>
+    <string name="updater_download_mirror_auto">Automatycznie wybieraj dostępny serwer lustrzany</string>
+    <string name="updater_download_mirror_fastest">Testuj i używaj najszybszego serwera lustrzanego</string>
+    <string name="updater_download_mirror_choose">Pokaż dostępne serwery lustrzane</string>
+    <string name="updater_download_mirror_dialog_message">Opcja „automatycznie wybieraj dostępny serwer lustrzany” pozwala serwisowi SourceForge wybrać serwer lustrzany. Opcja „testowanie” przed każdym pobraniem sprawdza kilka serwerów lustrzanych i wybiera najszybszy, co wiąże się z pobraniem kilku MB dodatkowych danych. Opcja „pokaż dostępne serwery lustrzane” wyświetla listę serwerów lustrzanych po dotknięciu przycisku „Pobierz”.</string>
+    <string name="updater_download_mirror_list_title">Dostępne serwery lustrzane</string>
+    <string name="updater_download_mirror_loading">Ładowanie serwerów lustrzanych…</string>
+    <string name="updater_download_mirror_list_failed">Nie udało się załadować serwerów lustrzanych. Trwa pobieranie z automatycznym wyborem.</string>
+    <string name="updater_download_speed">%1$s/s</string>
+    <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
+    <string name="updater_changelog_title">Co nowego w tej aktualizacji</string>
+    <string name="updater_changelog_loading">Ładowanie ostatnich zmian…</string>
+    <string name="updater_changelog_failed">Ostatnie zmiany są tymczasowo niedostępne.</string>
+    <string name="updater_changelog_empty">Nie podano listy zmian dla tej kompilacji.</string>
+    <string name="updater_changelog_show_complete">Pokaż pełną listę zmian</string>
+</resources>

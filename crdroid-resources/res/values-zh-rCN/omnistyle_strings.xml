@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="omnistyle_browse_header">标题栏</string>
+    <string name="omnistyle_custom_header_image_notice">标题栏图片已设置</string>
+    <string name="omnistyle_browse_theme_header">标题栏主题</string>
+    <string name="omnistyle_pick_header">选择标题栏图片</string>
+    <string name="omnistyle_navigate_up">返回上一级</string>
+    <string name="omnistyle_header_current">当前标题栏图片</string>
+    <string name="omnistyle_header_pack_summary"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%1$s</xliff:g> · 作者 <xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="creator">%2$s</xliff:g></string>
+    <plurals name="omnistyle_header_count">
+        <item quantity="other"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%d</xliff:g> 标题图</item>
+    </plurals>
+    <string name="omnistyle_header_empty_title">未安装标题栏素材包</string>
+    <string name="omnistyle_header_empty_summary">已安装的标题栏素材包将显示在此处</string>
+    <string name="omnistyle_header_pack_empty">此素材包内不含标题栏图片</string>
+</resources>

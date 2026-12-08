@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="generic_show_more">Больше</string>
+    <string name="generic_show_less">Меньше</string>
+    <string name="generic_back">Назад</string>
+    <string name="generic_appearance">Внешний вид</string>
+    <string name="generic_settings">Настройки</string>
+    <string name="generic_unknown">Неизвестно</string>
+    <string name="generic_off">Выкл.</string>
+    <string name="generic_on">Вкл.</string>
+    <string name="generic_more_options">Дополнительные параметры</string>
+    <string name="generic_advanced">Расширенные</string>
+    <string name="generic_retry">Повторить</string>
+    <string name="generic_search">Поиск</string>
+    <string name="generic_delete">Удалить</string>
+    <string name="generic_open">Открыть</string>
+    <string name="generic_save">Сохранить</string>
+    <string name="generic_clear">Очистить</string>
+    <string name="generic_share">Поделиться</string>
+    <string name="generic_copy">Копировать</string>
+    <string name="generic_sort">Сортировка</string>
+    <string name="generic_import">Импорт</string>
+    <string name="generic_export">Экспорт</string>
+    <string name="generic_select_all">Выбрать всё</string>
+    <string name="generic_pause">Пауза</string>
+    <string name="generic_resume">Продолжить</string>
+    <string name="generic_stop">Стоп</string>
+    <string name="generic_rename">Переименовать</string>
+    <string name="generic_refresh">Обновить</string>
+</resources>

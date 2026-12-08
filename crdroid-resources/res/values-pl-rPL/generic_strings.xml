@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="generic_show_more">Pokaż więcej</string>
+    <string name="generic_show_less">Pokaż mniej</string>
+    <string name="generic_back">Wstecz</string>
+    <string name="generic_appearance">Wygląd</string>
+    <string name="generic_settings">Ustawienia</string>
+    <string name="generic_unknown">Nieznane</string>
+    <string name="generic_off">Wyłącz</string>
+    <string name="generic_on">Włącz</string>
+    <string name="generic_more_options">Więcej opcji</string>
+    <string name="generic_advanced">Zaawansowane</string>
+    <string name="generic_retry">Ponów</string>
+    <string name="generic_search">Szukaj</string>
+    <string name="generic_delete">Usuń</string>
+    <string name="generic_open">Otwórz</string>
+    <string name="generic_save">Zapisz</string>
+    <string name="generic_clear">Wyczyść</string>
+    <string name="generic_share">Udostępnij</string>
+    <string name="generic_copy">Skopiuj</string>
+    <string name="generic_sort">Sortuj</string>
+    <string name="generic_import">Importuj</string>
+    <string name="generic_export">Exportuj</string>
+    <string name="generic_select_all">Zaznacz wszystko</string>
+    <string name="generic_pause">Wstrzymaj</string>
+    <string name="generic_resume">Wznów</string>
+    <string name="generic_stop">Zatrzymaj</string>
+    <string name="generic_rename">Zmień nazwę</string>
+    <string name="generic_refresh">Odśwież</string>
+</resources>

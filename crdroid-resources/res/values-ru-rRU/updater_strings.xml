@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="updater_link_telegram">Telegram</string>
+    <string name="updater_link_donate">Пожертвовать</string>
+    <string name="updater_link_forum">Форум</string>
+    <string name="updater_build_unofficial">Неофициальная</string>
+    <string name="updater_maintainer_by">от <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <string name="updater_menu_download_connections">Несколько потоков</string>
+    <string name="updater_menu_download_connections_summary">Применяется к новым загрузкам · %1$s</string>
+    <string name="updater_download_connections_dialog_message">Загрузка в несколько одновременных потоков может ускорить скачивание с медленных зеркал. Для загрузки, которая уже началась или была приостановлена, сохраняется количество запущенных соединений. Новое значение применяется начиная со следующей загрузки.</string>
+    <plurals name="updater_download_connections_count">
+        <item quantity="one">%d поток</item>
+        <item quantity="few">%d потока</item>
+        <item quantity="many">%d потоков</item>
+        <item quantity="other">%d потоков</item>
+    </plurals>
+    <string name="updater_menu_download_mirror">Зеркало загрузки</string>
+    <string name="updater_download_mirror_auto">Автовыбор доступного зеркала</string>
+    <string name="updater_download_mirror_fastest">Тест и использование быстрейшего зеркала</string>
+    <string name="updater_download_mirror_choose">Показать доступные зеркала</string>
+    <string name="updater_download_mirror_dialog_message">Автоматический выбор позволяет SourceForge выбрать зеркало. При тестировании, перед каждой загрузкой, проверяется несколько зеркал и используется самое быстрое, что требует дополнительных нескольких мегабайт данных. Если на выбранном зеркале нет файла, SourceForge выбирает другое.</string>
+    <string name="updater_download_mirror_list_title">Доступные зеркала</string>
+    <string name="updater_download_mirror_loading">Загрузка зеркал…</string>
+    <string name="updater_download_mirror_list_failed">Не удалось загрузить список зеркал. Загрузка выполняется с автовыбором.</string>
+    <string name="updater_download_speed">%1$s/с</string>
+    <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
+    <string name="updater_changelog_title">Что нового в этом обновлении</string>
+    <string name="updater_changelog_loading">Загрузка последних изменений…</string>
+    <string name="updater_changelog_failed">Список изменений временно недоступен.</string>
+    <string name="updater_changelog_empty">Для этой сборки журнал изменений отсутствует.</string>
+    <string name="updater_changelog_show_complete">Полный список изменений</string>
+</resources>

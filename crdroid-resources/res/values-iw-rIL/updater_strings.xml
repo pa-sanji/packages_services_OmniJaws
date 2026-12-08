@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="updater_link_telegram">Telegram</string>
+    <string name="updater_link_donate">Donate</string>
+    <string name="updater_link_forum">Forum</string>
+    <string name="updater_build_unofficial">Unofficial</string>
+    <string name="updater_maintainer_by">by <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <string name="updater_menu_download_connections">Parallel connections</string>
+    <string name="updater_menu_download_connections_summary">%1$s · Applies to new downloads</string>
+    <string name="updater_download_connections_dialog_message">Downloading over several connections at once can speed up slow mirrors. A download that has already started or is paused keeps the number of connections it began with. The new value applies from the next download.</string>
+    <plurals name="updater_download_connections_count">
+        <item quantity="one">%d connection</item>
+        <item quantity="two">%d connections</item>
+        <item quantity="other">%d connections</item>
+    </plurals>
+    <string name="updater_menu_download_mirror">Download mirror</string>
+    <string name="updater_download_mirror_auto">Auto-select available mirror</string>
+    <string name="updater_download_mirror_fastest">Test and use fastest mirror</string>
+    <string name="updater_download_mirror_choose">Show available mirrors</string>
+    <string name="updater_download_mirror_dialog_message">Auto-select lets SourceForge pick a mirror. Testing tries several mirrors before each download and uses the fastest, using a few MB of extra data. Show available mirrors lists the mirrors when you tap Download.</string>
+    <string name="updater_download_mirror_list_title">Available mirrors</string>
+    <string name="updater_download_mirror_loading">Loading mirrors…</string>
+    <string name="updater_download_mirror_list_failed">Couldn\'t load mirrors. Downloading with auto-select.</string>
+    <string name="updater_download_speed">%1$s/s</string>
+    <string name="updater_download_speed_with_connections">%1$s · %2$s</string>
+    <string name="updater_changelog_title">What\'s new in this update</string>
+    <string name="updater_changelog_loading">Loading recent changes…</string>
+    <string name="updater_changelog_failed">Recent changes are temporarily unavailable.</string>
+    <string name="updater_changelog_empty">No changelog was provided for this build.</string>
+    <string name="updater_changelog_show_complete">Show complete changelog</string>
+</resources>

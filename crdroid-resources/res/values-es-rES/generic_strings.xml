@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="generic_show_more">Mostrar más</string>
+    <string name="generic_show_less">Mostrar menos</string>
+    <string name="generic_back">Atrás</string>
+    <string name="generic_appearance">Apariencia</string>
+    <string name="generic_settings">Ajustes</string>
+    <string name="generic_unknown">Desconocida</string>
+    <string name="generic_off">Desactivado</string>
+    <string name="generic_on">Activado</string>
+    <string name="generic_more_options">Más opciones</string>
+    <string name="generic_advanced">Avanzado</string>
+    <string name="generic_retry">Reintentar</string>
+    <string name="generic_search">Buscar</string>
+    <string name="generic_delete">Eliminar</string>
+    <string name="generic_open">Abrir</string>
+    <string name="generic_save">Guardar</string>
+    <string name="generic_clear">Borrar</string>
+    <string name="generic_share">Compartir</string>
+    <string name="generic_copy">Copiar</string>
+    <string name="generic_sort">Ordenar</string>
+    <string name="generic_import">Import</string>
+    <string name="generic_export">Export</string>
+    <string name="generic_select_all">Select all</string>
+    <string name="generic_pause">Pausa</string>
+    <string name="generic_resume">Reanudar</string>
+    <string name="generic_stop">Detener</string>
+    <string name="generic_rename">Renombrar</string>
+    <string name="generic_refresh">Actualizar</string>
+</resources>

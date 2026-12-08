@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="omnistyle_browse_header">ヘッダー</string>
+    <string name="omnistyle_custom_header_image_notice">ヘッダー画像を設定</string>
+    <string name="omnistyle_browse_theme_header">テーマのヘッダー</string>
+    <string name="omnistyle_pick_header">ヘッダー画像の選択</string>
+    <string name="omnistyle_navigate_up">上へ移動</string>
+    <string name="omnistyle_header_current">現在のヘッダー</string>
+    <string name="omnistyle_header_pack_summary"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%1$s</xliff:g> · by <xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="creator">%2$s</xliff:g></string>
+    <plurals name="omnistyle_header_count">
+        <item quantity="other"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%d</xliff:g> ヘッダー</item>
+    </plurals>
+    <string name="omnistyle_header_empty_title">ヘッダパックがインストールされていません</string>
+    <string name="omnistyle_header_empty_summary">インストールされているヘッダーパックがここに表示されます</string>
+    <string name="omnistyle_header_pack_empty">このパックにはヘッダーがありません</string>
+</resources>

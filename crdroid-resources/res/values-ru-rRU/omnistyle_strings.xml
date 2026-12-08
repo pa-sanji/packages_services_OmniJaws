@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="omnistyle_browse_header">Заголовки</string>
+    <string name="omnistyle_custom_header_image_notice">Изображение заголовка установлено</string>
+    <string name="omnistyle_browse_theme_header">Тема заголовков</string>
+    <string name="omnistyle_pick_header">Выбрать изображение заголовка</string>
+    <string name="omnistyle_navigate_up">Перейти вверх</string>
+    <string name="omnistyle_header_current">Текущий заголовок</string>
+    <string name="omnistyle_header_pack_summary"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%1$s</xliff:g> · от <xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="creator">%2$s</xliff:g></string>
+    <plurals name="omnistyle_header_count">
+        <item quantity="one"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%d</xliff:g> заголовок</item>
+        <item quantity="few"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%d</xliff:g> заголовка</item>
+        <item quantity="many"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%d</xliff:g> заголовков</item>
+        <item quantity="other"><xliff:g xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" id="count">%d</xliff:g> заголовков</item>
+    </plurals>
+    <string name="omnistyle_header_empty_title">Наборы заголовков не установлены</string>
+    <string name="omnistyle_header_empty_summary">Установленные наборы заголовков будут отображаться здесь</string>
+    <string name="omnistyle_header_pack_empty">В этом наборе нет заголовков</string>
+</resources>

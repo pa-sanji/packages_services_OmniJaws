@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="generic_show_more">顯示更多</string>
+    <string name="generic_show_less">顯示更少</string>
+    <string name="generic_back">返回</string>
+    <string name="generic_appearance">外觀</string>
+    <string name="generic_settings">設定</string>
+    <string name="generic_unknown">未知</string>
+    <string name="generic_off">關閉</string>
+    <string name="generic_on">開啟</string>
+    <string name="generic_more_options">更多選項</string>
+    <string name="generic_advanced">進階</string>
+    <string name="generic_retry">重試</string>
+    <string name="generic_search">搜尋</string>
+    <string name="generic_delete">Delete</string>
+    <string name="generic_open">Open</string>
+    <string name="generic_save">Save</string>
+    <string name="generic_clear">清除</string>
+    <string name="generic_share">Share</string>
+    <string name="generic_copy">Copy</string>
+    <string name="generic_sort">Sort</string>
+    <string name="generic_import">Import</string>
+    <string name="generic_export">Export</string>
+    <string name="generic_select_all">Select all</string>
+    <string name="generic_pause">Pause</string>
+    <string name="generic_resume">Resume</string>
+    <string name="generic_stop">Stop</string>
+    <string name="generic_rename">Rename</string>
+    <string name="generic_refresh">Refresh</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="updater_link_telegram">Telegram</string>
+    <string name="updater_link_donate">Támogatás</string>
+    <string name="updater_link_forum">Fórum</string>
+    <string name="updater_build_unofficial">Nem hivatalos</string>
+    <string name="updater_maintainer_by"><xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g> által</string>
+    <string name="updater_menu_download_connections">Párhuzamos kapcsolat</string>
+    <string name="updater_menu_download_connections_summary">%1$s · Új letöltésekre vonatkozik</string>
+    <string name="updater_download_connections_dialog_message">A több egyidejű kapcsolaton keresztüli letöltés felgyorsíthatja a lassú tükörszervereket. A már megkezdett vagy szüneteltetett letöltések megtartják azt a kapcsolatszámot, amellyel indultak. Az új érték a következő letöltéstől kezdve lép érvénybe.</string>
+    <plurals name="updater_download_connections_count">
+        <item quantity="one">%d kapcsolat</item>
+        <item quantity="other">%d kapcsolatok</item>
+    </plurals>
+    <string name="updater_menu_download_mirror">Letöltési tükörszerver</string>
+    <string name="updater_download_mirror_auto">Elérhető tükörszerver automatikus kiválasztása</string>
+    <string name="updater_download_mirror_fastest">Tesztelje és használja a leggyorsabb tükörszervert</string>
+    <string name="updater_download_mirror_choose">Elérhető tükörszerverek megjelenítése</string>
+    <string name="updater_download_mirror_dialog_message">Az automatikus kiválasztás lehetővé teszi a SourceForge számára, hogy tükörszervert válasszon. A tesztelés minden letöltés előtt több lehetőséget is kipróbál, és a leggyorsabbat használja, néhány MB plusz adatmennyiséggel. Az elérhető tükrökszerverek a Letöltés gombra koppintva jelennek meg.</string>
+    <string name="updater_download_mirror_list_title">Elérhető tükörszerverek</string>
+    <string name="updater_download_mirror_loading">Tükörszerverek betöltése…</string>
+    <string name="updater_download_mirror_list_failed">Nem sikerült betölteni a tükörszervereket. Letöltés automatikus kiválasztással.</string>
+    <string name="updater_download_speed">%1$s/s</string>
+    <string name="updater_download_speed_with_connections">%1$s - %2$s</string>
+    <string name="updater_changelog_title">Újdonságok ebben a frissítésben</string>
+    <string name="updater_changelog_loading">Legutóbbi változtatások betöltése…</string>
+    <string name="updater_changelog_failed">A legutóbbi módosítások átmenetileg nem érhetők el.</string>
+    <string name="updater_changelog_empty">Ehhez a verzióhoz nem készült változásnapló.</string>
+    <string name="updater_changelog_show_complete">Teljes változásnapló megjelenítése</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="updater_link_telegram">Telegram</string>
+    <string name="updater_link_donate">寄付</string>
+    <string name="updater_link_forum">フォーラム</string>
+    <string name="updater_build_unofficial">非公式</string>
+    <string name="updater_maintainer_by">by <xliff:g id="maintainer" example="neobuddy89">%1$s</xliff:g></string>
+    <string name="updater_menu_download_connections">並列接続</string>
+    <string name="updater_menu_download_connections_summary">%1$s · 新しいダウンロードに適用する</string>
+    <string name="updater_download_connections_dialog_message">複数の接続を同時に使用してダウンロードを行うと、低速なミラーサーバーからのダウンロードを高速化できる場合があります。すでに開始されている、あるいは一時停止中のダウンロードについては、開始時の接続数が維持されます。新しい設定値は、次回のダウンロードから適用されます。</string>
+    <plurals name="updater_download_connections_count">
+        <item quantity="other">%d 件の接続</item>
+    </plurals>
+    <string name="updater_menu_download_mirror">ダウンロードミラーサイト</string>
+    <string name="updater_download_mirror_auto">利用可能なミラーを自動選択</string>
+    <string name="updater_download_mirror_fastest">最速のミラーをテストして使用</string>
+    <string name="updater_download_mirror_choose">利用可能なミラーを表示</string>
+    <string name="updater_download_mirror_dialog_message">自動選択により、SourceForge はミラーを選択できます。テストはダウンロードの前に複数のミラーを試行し、数MBの追加データを使用して高速に使用します。 ダウンロードをタップすると、ミラーの一覧が表示されます。</string>
+    <string name="updater_download_mirror_list_title">利用可能なミラーを表示</string>
+    <string name="updater_download_mirror_loading">ミラーを読み込んでいます…</string>
+    <string name="updater_download_mirror_list_failed">ミラーをロードできませんでした。自動選択でダウンロードします。</string>
+    <string name="updater_download_speed">%1$s /秒</string>
+    <string name="updater_download_speed_with_connections">%1$s / %2$s</string>
+    <string name="updater_changelog_title">このアップデートの新機能</string>
+    <string name="updater_changelog_loading">最近の変更点を読み込み中…</string>
+    <string name="updater_changelog_failed">最近の変更点を一時的に取得できません。</string>
+    <string name="updater_changelog_empty">このビルドの変更履歴はありません。</string>
+    <string name="updater_changelog_show_complete">すべての変更履歴を表示</string>
+</resources>

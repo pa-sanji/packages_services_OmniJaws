@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="generic_show_more">さらに表示</string>
+    <string name="generic_show_less">表示を減らす</string>
+    <string name="generic_back">戻る</string>
+    <string name="generic_appearance">表示設定</string>
+    <string name="generic_settings">設定</string>
+    <string name="generic_unknown">不明</string>
+    <string name="generic_off">オフ</string>
+    <string name="generic_on">オン</string>
+    <string name="generic_more_options">詳細設定を表示</string>
+    <string name="generic_advanced">高度な設定</string>
+    <string name="generic_retry">再試行</string>
+    <string name="generic_search">検索</string>
+    <string name="generic_delete">削除</string>
+    <string name="generic_open">開く</string>
+    <string name="generic_save">保存</string>
+    <string name="generic_clear">消去</string>
+    <string name="generic_share">共有</string>
+    <string name="generic_copy">Copy</string>
+    <string name="generic_sort">Sort</string>
+    <string name="generic_import">Import</string>
+    <string name="generic_export">Export</string>
+    <string name="generic_select_all">Select all</string>
+    <string name="generic_pause">Pause</string>
+    <string name="generic_resume">Resume</string>
+    <string name="generic_stop">Stop</string>
+    <string name="generic_rename">Rename</string>
+    <string name="generic_refresh">Refresh</string>
+</resources>
